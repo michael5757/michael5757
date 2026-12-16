@@ -2,13 +2,15 @@
 
 ## Hey, I'm Nava
 
-I teach undergraduates and master's students and spend much of my time designing cybersecurity degree programs. I created a technical degree program in cybersecurity. I've taught cryptography and cryptanalysis at the graduate level.
+I'm an electronics and automation engineer with a master's degree in cybersecurity and a background in industrial cybersecurity.
 
-I'm an electronics and automation engineer with a master's in cybersecurity and a specialization in industrial cybersecurity.
+I spend most of my time teaching undergraduate and graduate students and developing academic programs. One of the projects I'm most proud of is creating a technical degree program in cybersecurity. I've also taught cryptography and cryptanalysis at the graduate level.
 
-Outside the classroom, I program PLCs for industrial automation and build systems that monitor environmental conditions in medical labs. My research has focused on renewable energy and distributed networks of IoT sensors.
+Outside of teaching, I work on industrial automation, programming PLCs and developing systems to monitor environmental conditions in medical laboratories.
 
-In my spare time I contribute to open source projects in C and Rust.
+Over the years I've been involved in research on renewable energy, IoT and distributed sensor networks. I also have a conference paper on computer networks in a Q3-ranked journal.
+
+In my spare time I enjoy digging into open source projects, mostly written in C and Rust. I'm particularly interested in networking, memory safety and software reliability.
 
 ### Open source contributions
 
