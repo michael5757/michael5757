@@ -8,7 +8,7 @@ I'm an electronics and automation engineer with a master's in cybersecurity and 
 
 Outside the classroom, I program PLCs for industrial automation and build systems that monitor environmental conditions in medical labs. My research has focused on renewable energy and distributed networks of IoT sensors.
 
-In my spare time I contribute to open source projects in C and Rust. Lately I've been working on how DNS resolvers handle requests when a private server goes offline.
+In my spare time I contribute to open source projects in C and Rust. L
 
 ### Open source contributions
 
