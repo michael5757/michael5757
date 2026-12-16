@@ -2,9 +2,13 @@
 
 ## Hey, I'm Nava
 
-I'm an electronics and automation engineer with a master's in cybersecurity and a specialization in industrial cybersecurity. I've taught cryptography and cryptanalysis and worked on sensor networks for renewable energy research.
+I teach undergraduates and master's students and spend much of my time designing cybersecurity degree programs. In Ecuador, I created a technical degree program in cybersecurity. I've taught cryptography and cryptanalysis at the graduate level.
 
-These days I spend most of my open source time in C and Rust. Lately I've been working on how DNS resolvers handle retries when a private server goes offline.
+I'm an electronics and automation engineer with a master's in cybersecurity and a specialization in industrial cybersecurity.
+
+Outside the classroom, I program PLCs for industrial automation and build systems that monitor environmental conditions in medical labs. My research has focused on renewable energy and distributed networks of IoT sensors.
+
+In my spare time I contribute to open source projects in C and Rust. Lately I've been working on how DNS resolvers handle requests when a private server goes offline.
 
 ### Open source contributions
 
@@ -15,6 +19,6 @@ More work on [DNS routing](https://github.com/c-ares/c-ares/pull/1527) and [comp
 ### Technologies
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/technologies-light.png">
-  <img alt="C, C++, Rust, Python, Java, C#, Linux, Git, MATLAB and LabVIEW" src="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/technologies.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/skills-light.png">
+  <img alt="C, C++, Rust, Python, Java, C#, Linux, Git, PLC, SCADA, HMI, MATLAB, LabVIEW, Multisim, cryptography, OT security and network security" src="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/skills-dark.png">
 </picture>
