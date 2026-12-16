@@ -2,13 +2,13 @@
 
 ## Hey, I'm Nava
 
-I teach undergraduates and master's students and spend much of my time designing cybersecurity degree programs. In Ecuador, I created a technical degree program in cybersecurity. I've taught cryptography and cryptanalysis at the graduate level.
+I teach undergraduates and master's students and spend much of my time designing cybersecurity degree programs. I created a technical degree program in cybersecurity. I've taught cryptography and cryptanalysis at the graduate level.
 
 I'm an electronics and automation engineer with a master's in cybersecurity and a specialization in industrial cybersecurity.
 
 Outside the classroom, I program PLCs for industrial automation and build systems that monitor environmental conditions in medical labs. My research has focused on renewable energy and distributed networks of IoT sensors.
 
-In my spare time I contribute to open source projects in C and Rust. L
+In my spare time I contribute to open source projects in C and Rust.
 
 ### Open source contributions
 
