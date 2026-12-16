@@ -1,16 +1,16 @@
-![NAVA](assets/NAVA.svg)
+![NAVA](assets/NAVA-animated.svg)
 
 ## Hey, I'm Nava
 
-My background is in electronics and automation, with a master's degree in cybersecurity and a specialization in industrial cybersecurity.
+I'm an electronics and automation engineer with a master's in cybersecurity and a specialization in industrial cybersecurity. I've taught cryptography and cryptanalysis and worked on sensor networks for renewable energy research.
 
-I've taught cryptography and cryptanalysis at the graduate level and spent several years working in academic labs. I've also been involved in research on renewable energy and distributed sensor networks.
+These days I spend most of my open source time in C and Rust. Lately I've been working on how DNS resolvers handle retries when a private server goes offline.
 
-Lately I've been spending more time contributing to open source projects, mostly working with C and Rust. I enjoy digging into existing code and figuring out how things behave when something goes wrong.
+### Open source contributions
 
-### Interests
+<p align="center"><a href="https://github.com/c-ares/c-ares/pull/1485"><img width="32%" src="assets/c-ares.png" alt="c-ares · DNS lookups"></a>&nbsp;<a href="https://github.com/libarchive/libarchive/pull/3987"><img width="32%" src="assets/libarchive.png" alt="libarchive · Safer file extraction"></a>&nbsp;<a href="https://github.com/gyscos/zstd-rs/pull/428"><img width="32%" src="assets/zstd-rs.png" alt="zstd-rs · Partial buffer writes"></a></p>
 
-Software security, cryptography, industrial control systems, networking and embedded systems.
+More work on [DNS routing](https://github.com/c-ares/c-ares/pull/1527) and [compression tests](https://github.com/gyscos/zstd-rs/pull/429)
 
 ### Technologies
 
@@ -18,9 +18,3 @@ Software security, cryptography, industrial control systems, networking and embe
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/technologies-light.png">
   <img alt="C, C++, Rust, Python, Java, C#, Linux, Git, MATLAB and LabVIEW" src="https://raw.githubusercontent.com/michael5757/michael5757/main/assets/technologies.png">
 </picture>
-
-### Open source
-
-- [c-ares](https://github.com/c-ares/c-ares/pull/1485) for DNS lookups and [domain routing](https://github.com/c-ares/c-ares/pull/1527)
-- [libarchive](https://github.com/libarchive/libarchive/pull/3987) for safer archive extraction examples
-- [zstd-rs](https://github.com/gyscos/zstd-rs/pull/428) for buffer handling and [compression tests](https://github.com/gyscos/zstd-rs/pull/429)
