@@ -1,4 +1,4 @@
-![NAVA](assets/NAVA-animated.svg)
+![NAVA](assets/NAVA-animated.gif)
 
 ## Hey, I'm Nava
 
